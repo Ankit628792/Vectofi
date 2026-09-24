@@ -620,7 +620,10 @@ export default function App() {
       </main>
 
       {/* Footer */}
-      <Footer onNavigate={navigateTo} onOpenShortcuts={() => setShortcutsModalOpen(true)} />
+      <Footer
+        onNavigate={navigateTo}
+        onOpenShortcuts={() => setShortcutsModalOpen(true)}
+      />
 
       {/* Icon Detail Laboratory Modal */}
       {selectedIcon && (

@@ -196,7 +196,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenShortcuts }) =
                 <button
                   type="button"
                   onClick={onOpenShortcuts}
-                  className="hover:text-blue-400 transition-colors cursor-pointer"
+                  className="hover:text-blue-400 transition-colors cursor-pointer text-left"
                 >
                   Shortcuts (press ?)
                 </button>
