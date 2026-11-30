@@ -75,4 +75,4 @@ Vectofi implements lightweight, standards-compliant CSS and SVG keyframe animati
 - **Author**: Ankit Kumar
 - **Instagram**: [https://www.instagram.com/ankit_628792](https://www.instagram.com/ankit_628792)
 - **Repository**: [https://github.com/Ankit628792/vectofi](https://github.com/Ankit628792/vectofi)
-- **Live Studio**: [https://vectofi.vercel.app](https://vectofi.vercel.app)
+- **Live Studio**: [https://vectofi.delanki.com](https://vectofi.delanki.com)

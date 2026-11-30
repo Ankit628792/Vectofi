@@ -6,7 +6,7 @@
 [![React](https://img.shields.io/badge/React-19-cyan.svg)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-38bdf8.svg)](https://tailwindcss.com/)
 [![Vite](https://img.shields.io/badge/Vite-6-646cff.svg)](https://vitejs.dev/)
-[![Icons](https://img.shields.io/badge/Icons-17000%2B-emerald.svg)](https://vectofi.vercel.app)
+[![Icons](https://img.shields.io/badge/Icons-17000%2B-emerald.svg)](https://vectofi.delanki.com)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub](https://img.shields.io/badge/GitHub-Ankit628792%2Fvectofi-181717.svg?logo=github)](https://github.com/Ankit628792/vectofi)
 
@@ -113,7 +113,7 @@ npm run dev
 
 ## Repository & Links
 
-- **Live Application**: [https://vectofi.vercel.app](https://vectofi.vercel.app)
+- **Live Application**: [https://vectofi.delanki.com](https://vectofi.delanki.com)
 - **GitHub Repository**: [https://github.com/Ankit628792/vectofi](https://github.com/Ankit628792/vectofi)
 - **Issues & Discussions**: [https://github.com/Ankit628792/vectofi/issues](https://github.com/Ankit628792/vectofi/issues)
 

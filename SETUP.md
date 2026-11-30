@@ -45,7 +45,7 @@ cp .env.example .env
 Variables in `.env.example`:
 ```env
 # Base host URL for deployment (used in sitemap and robots.txt generation)
-APP_URL=https://vectofi.vercel.app
+APP_URL=https://vectofi.delanki.com
 ```
 
 ---

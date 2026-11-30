@@ -182,5 +182,5 @@ const { body, isLoaded } = useIconBody(icon, isIntersecting);
 - `ICON_COUNT_DISPLAY`: Display string formatted as `'17,000+'`.
 - `ANIMATED_ICONS_DISPLAY`: Display string formatted as `'16,000+'`.
 - `CATEGORIES_COUNT`: Total registered categories evaluated dynamically as `${ICON_CATEGORIES.length}` (`20`).
-- `APP_CANONICAL_URL`: `https://vectofi.vercel.app/`.
+- `APP_CANONICAL_URL`: `https://vectofi.delanki.com/`.
 - `APP_REPOSITORY_URL`: `https://github.com/Ankit628792/vectofi`.

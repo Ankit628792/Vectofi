@@ -9,7 +9,7 @@
 - **Grid Dimension**: 24 × 24 px viewBox
 - **Default Stroke**: 2px (round linecap & linejoin)
 - **License**: MIT & Apache 2.0 Open Source
-- **Official URL**: [https://vectofi.vercel.app](https://vectofi.vercel.app)
+- **Official URL**: [https://vectofi.delanki.com](https://vectofi.delanki.com)
 
 ---
 
