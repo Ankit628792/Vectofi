@@ -1,6 +1,6 @@
 {
   "name": "vectofi",
-  "version": "2.6.1",
+  "version": "2.6.2",
   "description": "Developer-first SVG icon library with 17,000+ static and animated vector icons across 20 categories, interactive SVG laboratory, framework code generators, and vector art design system.",
   "private": true,
   "type": "module",
